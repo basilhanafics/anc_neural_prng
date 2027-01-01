@@ -1,0 +1,29 @@
+[
+ {
+  "label": "MT19937",
+  "battery": "small",
+  "n_stats": 15,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 17,
+  "all_passed": true
+ },
+ {
+  "label": "MT19937",
+  "battery": "rabbit",
+  "n_stats": 40,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 351,
+  "all_passed": true
+ },
+ {
+  "label": "MT19937",
+  "battery": "alphabit",
+  "n_stats": 17,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 41,
+  "all_passed": true
+ }
+]

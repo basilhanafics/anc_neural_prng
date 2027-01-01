@@ -1,0 +1,18 @@
+{
+ "var": "R",
+ "seed": 6,
+ "train_log": {},
+ "single_round": {
+  "bias_max": 0.4980499744415283,
+  "sac_R_mean": 0.05386640504002571,
+  "sac_R_maxdev": 0.4989500045776367,
+  "sac_K_mean": 0.05361875146627426,
+  "sac_K_maxdev": 0.49889999628067017
+ },
+ "posthoc_bob_bit_acc": 0.7410601377487183,
+ "posthoc_eve_bit_acc": 0.7135976552963257,
+ "train_s": 55,
+ "tag": "R",
+ "arch": "relu256",
+ "wbob": 1.0
+}

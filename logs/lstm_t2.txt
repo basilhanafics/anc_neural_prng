@@ -1,0 +1,5 @@
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+2 bits changed 0.256 {'order1': (0.4863, 0.7438), 'order2': (0.9997, 0.9399), 'order3': (0.9996, 0.9185), 'order4': (0.9995, 0.8966), 'order5': (0.9994, 0.8754)}
+   beyond 2^20: {'order1': (0.0, 0.492), 'order2': (1.0, 0.9454), 'order3': (1.0, 0.9267), 'order4': (1.0, 0.9), 'order5': (1.0, 0.8865)}
+   stats {'ones': 0.4974639415740967, 'monobit_p': 7.227383097180716e-96, 'byte_chi2_p': 0.0} brute {'success': np.float64(1.0), 'mean_candidates': 1.0, 'seconds_per_target': 0.08021422624588012, 'n_targets': 100} nb mlp (0.9095967411994934, 0.9081557393074036, 0.9111499190330505) copy 0.5012654622395833

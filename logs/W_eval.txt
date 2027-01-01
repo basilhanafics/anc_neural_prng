@@ -1,0 +1,1 @@
+{"tag": "Waa", "seed": 1, "train_log_last": {"step": 12000, "bob_err": 0.5001913905143738, "eve_err": 0.49915891885757446, "t": 1294}, "bob_acc": 0.5004640817642212, "eve_cotrained_acc": 0.4995359480381012, "converged": false, "diffusion": {"key_flip": 0.0, "ctr_bit_flip": 0.0, "next_counter": 0.0, "max_abs_bit_bias": 0.5, "mean_abs_bit_bias": 0.5}}

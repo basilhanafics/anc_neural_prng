@@ -1,0 +1,17 @@
+aa 1 sign {'ones': 0.5279, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.9045, 'copy_prev_acc': 0.9707}
+aa 1 debiased_sign {'ones': 0.5412, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.9032, 'copy_prev_acc': 0.9698}
+aa 1 quantile_2bit {'ones': 0.5697, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 128, 'mlp_next_call_acc': 0.8467, 'copy_prev_acc': 0.9415}
+aa 1 cdf_8bit {'ones': 0.5209, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 512, 'mlp_next_call_acc': 0.664, 'copy_prev_acc': 0.6943}
+hard1 1 sign {'ones': 0.5307, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.8664, 'copy_prev_acc': 0.67}
+hard1 1 debiased_sign {'ones': 0.5314, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.8666, 'copy_prev_acc': 0.6731}
+hard1 1 quantile_2bit {'ones': 0.5297, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 128, 'mlp_next_call_acc': 0.8567, 'copy_prev_acc': 0.5433}
+hard1 1 cdf_8bit {'ones': 0.5116, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 512, 'mlp_next_call_acc': 0.622, 'copy_prev_acc': 0.5162}
+hard4 1 sign {'ones': 0.5528, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.8637, 'copy_prev_acc': 0.6488}
+hard4 1 debiased_sign {'ones': 0.5564, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.8673, 'copy_prev_acc': 0.6533}
+hard4 1 quantile_2bit {'ones': 0.5414, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 128, 'mlp_next_call_acc': 0.8571, 'copy_prev_acc': 0.5319}
+hard4 1 cdf_8bit {'ones': 0.5137, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 512, 'mlp_next_call_acc': 0.6264, 'copy_prev_acc': 0.5105}
+paper 1 sign {'ones': 0.5212, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.91, 'copy_prev_acc': 0.8915}
+paper 1 debiased_sign {'ones': 0.4823, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 64, 'mlp_next_call_acc': 0.9111, 'copy_prev_acc': 0.8928}
+paper 1 quantile_2bit {'ones': 0.4887, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 128, 'mlp_next_call_acc': 0.8525, 'copy_prev_acc': 0.8123}
+paper 1 cdf_8bit {'ones': 0.5023, 'monobit_p': 0.0, 'byte_chi2_p': 0.0, 'bits_per_call': 512, 'mlp_next_call_acc': 0.6237, 'copy_prev_acc': 0.5945}
+EX_DONE

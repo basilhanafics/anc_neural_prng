@@ -1,0 +1,33 @@
+P 6 {'bias_max': 0.45864999294281006, 'sac_R_mean': 0.0849921852350235, 'sac_R_maxdev': 0.476749986410141, 'sac_K_mean': 0.06911952793598175, 'sac_K_maxdev': 0.4803999960422516} {'posthoc_bob_bit_acc': 0.4994257688522339, 'posthoc_eve_bit_acc': 0.5052672028541565} 212
+P 6 rounds_to_pass 29 r8:b219/f190 r16:b59/f19 r24:b18/f3 r32:b4/f2 r40:b3/f3 r48:b3/f2 r64:b3/f3 r80:b2/f3 r96:b3/f3
+PD 6 {'bias_max': 0.05470001697540283, 'sac_R_mean': 0.12176875025033951, 'sac_R_maxdev': 0.3848000168800354, 'sac_K_mean': 0.10732343792915344, 'sac_K_maxdev': 0.3971500098705292} {'posthoc_bob_bit_acc': 0.5755289196968079, 'posthoc_eve_bit_acc': 0.6065179705619812} 294
+PD 6 rounds_to_pass 11 r8:b26/f7 r16:b3/f3 r24:b3/f2 r32:b3/f2 r40:b3/f3 r48:b3/f3 r64:b3/f3 r80:b3/f3 r96:b3/f3
+G 7 {'bias_max': 0.4894999861717224, 'sac_R_mean': 0.10330234467983246, 'sac_R_maxdev': 0.49184998869895935, 'sac_K_mean': 0.04821796715259552, 'sac_K_maxdev': 0.49540001153945923} {'posthoc_bob_bit_acc': 0.7169320583343506, 'posthoc_eve_bit_acc': 0.7106687426567078} 803
+G 7 rounds_to_pass 14 r8:b142/f93 r16:b3/f3 r24:b3/f4 r32:b3/f3 r40:b3/f2 r48:b3/f3 r64:b3/f3 r80:b4/f3 r96:b3/f3
+G 8 {'bias_max': 0.4153500199317932, 'sac_R_mean': 0.12688827514648438, 'sac_R_maxdev': 0.4569999873638153, 'sac_K_mean': 0.07127968966960907, 'sac_K_maxdev': 0.4772000014781952} {'posthoc_bob_bit_acc': 0.617133617401123, 'posthoc_eve_bit_acc': 0.6213703155517578} 882
+G 8 rounds_to_pass 10 r8:b18/f6 r16:b3/f2 r24:b2/f3 r32:b3/f3 r40:b3/f2 r48:b2/f2 r64:b3/f3 r80:b3/f3 r96:b3/f3
+P 9 {'bias_max': 0.476500004529953, 'sac_R_mean': 0.09937187284231186, 'sac_R_maxdev': 0.48669999837875366, 'sac_K_mean': 0.07874921709299088, 'sac_K_maxdev': 0.4872500002384186} {'posthoc_bob_bit_acc': 0.5004023313522339, 'posthoc_eve_bit_acc': 0.5059219002723694} 269
+P 9 rounds_to_pass 29 r8:b218/f189 r16:b71/f21 r24:b20/f3 r32:b4/f3 r40:b3/f3 r48:b3/f3 r64:b4/f4 r80:b2/f3 r96:b3/f3
+PD 9 {'bias_max': 0.04280000925064087, 'sac_R_mean': 0.12212343513965607, 'sac_R_maxdev': 0.38519999384880066, 'sac_K_mean': 0.10661093890666962, 'sac_K_maxdev': 0.3990499973297119} {'posthoc_bob_bit_acc': 0.5770968794822693, 'posthoc_eve_bit_acc': 0.6145765781402588} 354
+PD 9 rounds_to_pass 12 r8:b37/f13 r16:b2/f2 r24:b3/f3 r32:b3/f3 r40:b3/f3 r48:b3/f3 r64:b3/f3 r80:b3/f3 r96:b3/f3
+G 10 {'bias_max': 0.468500018119812, 'sac_R_mean': 0.09880781173706055, 'sac_R_maxdev': 0.478549987077713, 'sac_K_mean': 0.048882029950618744, 'sac_K_maxdev': 0.4907500147819519} {'posthoc_bob_bit_acc': 0.7367687225341797, 'posthoc_eve_bit_acc': 0.7271687388420105} 755
+G 10 rounds_to_pass 12 r8:b44/f34 r16:b3/f3 r24:b3/f2 r32:b3/f3 r40:b4/f3 r48:b2/f2 r64:b3/f2 r80:b3/f2 r96:b2/f3
+AS 5 {'bias_max': 0.5, 'sac_R_mean': 0.025101562961935997, 'sac_R_maxdev': 0.5, 'sac_K_mean': 0.057697657495737076, 'sac_K_maxdev': 0.5} {'posthoc_bob_bit_acc': 0.7156179547309875, 'posthoc_eve_bit_acc': 0.6435703039169312} 190
+AS 5 rounds_to_pass 88 r8:b256/f256 r16:b253/f250 r24:b191/f153 r32:b154/f95 r40:b111/f50 r48:b45/f11 r64:b43/f10 r80:b7/f3 r96:b3/f2
+A_tanh512 4 {'bias_max': 0.4240500032901764, 'sac_R_mean': 0.01818828098475933, 'sac_R_maxdev': 0.49950000643730164, 'sac_K_mean': 0.046980470418930054, 'sac_K_maxdev': 0.4855499863624573} {'posthoc_bob_bit_acc': 0.925866425037384, 'posthoc_eve_bit_acc': 0.6393070220947266} 305
+A_tanh512 4 rounds_to_pass None r8:b256/f256 r16:b256/f256 r24:b244/f233 r32:b218/f195 r40:b172/f129 r48:b130/f74 r64:b70/f20 r80:b21/f3 r96:b8/f3
+R_tanh512 4 {'bias_max': 0.19929999113082886, 'sac_R_mean': 0.057105470448732376, 'sac_R_maxdev': 0.4518499970436096, 'sac_K_mean': 0.055790625512599945, 'sac_K_maxdev': 0.45555001497268677} {'posthoc_bob_bit_acc': 0.9647265672683716, 'posthoc_eve_bit_acc': 0.8281883001327515} 83
+R_tanh512 4 rounds_to_pass 24 r8:b225/f199 r16:b43/f10 r24:b3/f3 r32:b3/f3 r40:b2/f3 r48:b2/f3 r64:b3/f3 r80:b2/f2 r96:b2/f2
+D_tanh512 4 {'bias_max': 0.02424997091293335, 'sac_R_mean': 0.06161406263709068, 'sac_R_maxdev': 0.4505999982357025, 'sac_K_mean': 0.061311718076467514, 'sac_K_maxdev': 0.4465000033378601} {'posthoc_bob_bit_acc': 0.9481062293052673, 'posthoc_eve_bit_acc': 0.8218867182731628} 262
+D_tanh512 4 rounds_to_pass 23 r8:b218/f194 r16:b99/f40 r24:b4/f2 r32:b3/f2 r40:b2/f3 r48:b3/f2 r64:b3/f2 r80:b3/f3 r96:b3/f3
+AD_tanh512 4 {'bias_max': 0.01155000925064087, 'sac_R_mean': 0.032988280057907104, 'sac_R_maxdev': 0.47519999742507935, 'sac_K_mean': 0.07108359038829803, 'sac_K_maxdev': 0.4390999972820282} {'posthoc_bob_bit_acc': 0.9891937375068665, 'posthoc_eve_bit_acc': 0.6866429448127747} 524
+AD_tanh512 4 rounds_to_pass 51 r8:b256/f256 r16:b239/f225 r24:b148/f96 r32:b53/f14 r40:b12/f3 r48:b10/f3 r64:b3/f3 r80:b3/f3 r96:b3/f3
+A_tanh512 5 {'bias_max': 0.41530001163482666, 'sac_R_mean': 0.019789062440395355, 'sac_R_maxdev': 0.4986500144004822, 'sac_K_mean': 0.05163281410932541, 'sac_K_maxdev': 0.4856500029563904} {'posthoc_bob_bit_acc': 0.9287046790122986, 'posthoc_eve_bit_acc': 0.6465890407562256} 278
+A_tanh512 5 rounds_to_pass 88 r8:b256/f256 r16:b256/f256 r24:b245/f235 r32:b233/f213 r40:b216/f184 r48:b179/f130 r64:b56/f13 r80:b8/f3 r96:b3/f2
+R_tanh512 5 {'bias_max': 0.23989999294281006, 'sac_R_mean': 0.055556248873472214, 'sac_R_maxdev': 0.4582499861717224, 'sac_K_mean': 0.056813281029462814, 'sac_K_maxdev': 0.4552000164985657} {'posthoc_bob_bit_acc': 0.9594398140907288, 'posthoc_eve_bit_acc': 0.8235445022583008} 87
+R_tanh512 5 rounds_to_pass 26 r8:b245/f235 r16:b56/f16 r24:b13/f3 r32:b3/f3 r40:b3/f3 r48:b3/f4 r64:b3/f3 r80:b2/f2 r96:b2/f3
+D_tanh512 5 {'bias_max': 0.015500009059906006, 'sac_R_mean': 0.06108046695590019, 'sac_R_maxdev': 0.44749999046325684, 'sac_K_mean': 0.06076406314969063, 'sac_K_maxdev': 0.4487999975681305} {'posthoc_bob_bit_acc': 0.9506000280380249, 'posthoc_eve_bit_acc': 0.8232781291007996} 280
+D_tanh512 5 rounds_to_pass 21 r8:b204/f165 r16:b32/f21 r24:b3/f3 r32:b3/f3 r40:b3/f3 r48:b3/f3 r64:b2/f2 r80:b3/f3 r96:b3/f3
+AD_tanh512 5 {'bias_max': 0.011500000953674316, 'sac_R_mean': 0.03434218838810921, 'sac_R_maxdev': 0.47565001249313354, 'sac_K_mean': 0.0682695284485817, 'sac_K_maxdev': 0.4560999870300293} {'posthoc_bob_bit_acc': 0.98525470495224, 'posthoc_eve_bit_acc': 0.6959304809570312} 510
+AD_tanh512 5 rounds_to_pass 59 r8:b256/f256 r16:b241/f230 r24:b227/f205 r32:b94/f35 r40:b62/f15 r48:b48/f8 r64:b3/f3 r80:b2/f3 r96:b3/f3
+DONE

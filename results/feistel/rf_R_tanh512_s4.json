@@ -1,0 +1,18 @@
+{
+ "var": "R",
+ "seed": 4,
+ "train_log": {},
+ "single_round": {
+  "bias_max": 0.19929999113082886,
+  "sac_R_mean": 0.057105470448732376,
+  "sac_R_maxdev": 0.4518499970436096,
+  "sac_K_mean": 0.055790625512599945,
+  "sac_K_maxdev": 0.45555001497268677
+ },
+ "posthoc_bob_bit_acc": 0.9647265672683716,
+ "posthoc_eve_bit_acc": 0.8281883001327515,
+ "train_s": 83,
+ "tag": "R_tanh512",
+ "arch": "tanh512",
+ "wbob": 1.0
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/claude/anc_prng/lstm_tests.py", line 43, in <module>
+    r['stats'] = basic_stats(g); r['brute_force'] = brute(g)
+                                                    ~~~~~^^^
+  File "/home/claude/anc_prng/lstm_tests.py", line 34, in brute
+    ok += (LP.words(g, int(c[0]), fut) == LP.words(g, s, fut)).all()
+                           ~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0

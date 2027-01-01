@@ -1,0 +1,34 @@
+{
+ "sign": {
+  "ones": 0.552780270576477,
+  "monobit_p": 0.0,
+  "byte_chi2_p": 0.0,
+  "bits_per_call": 64,
+  "mlp_next_call_acc": 0.8636564016342163,
+  "copy_prev_acc": 0.6487630208333334
+ },
+ "debiased_sign": {
+  "ones": 0.5563840866088867,
+  "monobit_p": 0.0,
+  "byte_chi2_p": 0.0,
+  "bits_per_call": 64,
+  "mlp_next_call_acc": 0.8673356175422668,
+  "copy_prev_acc": 0.6533414713541666
+ },
+ "quantile_2bit": {
+  "ones": 0.5413926243782043,
+  "monobit_p": 0.0,
+  "byte_chi2_p": 0.0,
+  "bits_per_call": 128,
+  "mlp_next_call_acc": 0.8570902347564697,
+  "copy_prev_acc": 0.5319124348958333
+ },
+ "cdf_8bit": {
+  "ones": 0.5136810094118118,
+  "monobit_p": 0.0,
+  "byte_chi2_p": 0.0,
+  "bits_per_call": 512,
+  "mlp_next_call_acc": 0.6263813376426697,
+  "copy_prev_acc": 0.5105199178059896
+ }
+}

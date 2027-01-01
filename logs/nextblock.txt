@@ -1,0 +1,55 @@
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+lcg:0 {"copy_prev_acc": 0.5034989420572917, "mlp_acc": [0.7064396142959595, 0.7055726647377014, 0.7072770595550537], "mlp_bits_per_bit": [0.6130662560462952, 0.6122445464134216, 0.6138884425163269], "gpt_bits_per_byte": [8.028253555297852, 8.026744842529297, 8.029781341552734], "gpt_bit_acc": [0.5010847981770833, 0.5004719441731771, 0.5017261861165364], "gpt_train_s": 172, "spec": "lcg:0"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+aes:0 {"copy_prev_acc": 0.500177001953125, "mlp_acc": [0.5000598430633545, 0.4995470941066742, 0.5005151033401489], "mlp_bits_per_bit": [1.0003526210784912, 1.0003165006637573, 1.000389575958252], "gpt_bits_per_byte": [8.051839828491211, 8.050559997558594, 8.053058624267578], "gpt_bit_acc": [0.4998295084635417, 0.499249267578125, 0.5004509684244791], "gpt_train_s": 169, "spec": "aes:0"}
+Traceback (most recent call last):
+  File "/home/claude/anc_prng/evaluate.py", line 48, in <module>
+    r = attacks.next_block_attack(make(spec), budget_s=int(sys.argv[3]) if len(sys.argv) > 3 else 150)
+  File "/home/claude/anc_prng/attacks.py", line 46, in next_block_attack
+    Xtr, _ = windows_fast(make_gen, n_train, per_key, ctx+1, rng, 0)
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/anc_prng/attacks.py", line 28, in windows_fast
+    X.append(g.blocks(st, per_key*L).reshape(per_key, L, N)); ids += [k]*per_key
+             ~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/claude/anc_prng/gens.py", line 19, in blocks
+    nonce = int(b0).to_bytes(4, 'little') + bytes(12)
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+OverflowError: int too big to convert
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+MT19937:0 {"copy_prev_acc": 0.500257568359375, "mlp_acc": [0.500017523765564, 0.49941152334213257, 0.5006023049354553], "mlp_bits_per_bit": [1.0004833936691284, 1.0004395246505737, 1.0005245208740234], "gpt_bits_per_byte": [8.04700756072998, 8.045482635498047, 8.04855728149414], "gpt_bit_acc": [0.5001957194010417, 0.499638671875, 0.5007633870442708], "gpt_train_s": 163, "spec": "MT19937:0"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+PCG64:0 {"copy_prev_acc": 0.5006176757812499, "mlp_acc": [0.500659167766571, 0.5000883340835571, 0.5012827515602112], "mlp_bits_per_bit": [1.0004291534423828, 1.0003836154937744, 1.0004758834838867], "gpt_bits_per_byte": [8.042509078979492, 8.041341781616211, 8.043652534484863], "gpt_bit_acc": [0.5000174967447917, 0.49949747721354165, 0.5005359497070313], "gpt_train_s": 166, "spec": "PCG64:0"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+urandom:0 {"copy_prev_acc": 0.5001814778645833, "mlp_acc": [0.5000577569007874, 0.4994741380214691, 0.5006740093231201], "mlp_bits_per_bit": [1.000405192375183, 1.0003634691238403, 1.0004483461380005], "gpt_bits_per_byte": [8.046745300292969, 8.045238494873047, 8.048243522644043], "gpt_bit_acc": [0.5001562500000001, 0.4996001993815104, 0.5007064615885417], "gpt_train_s": 171, "spec": "urandom:0"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+anc:aa:1 {"copy_prev_acc": 0.9685205078125, "mlp_acc": [0.9523673057556152, 0.9480589032173157, 0.956365168094635], "mlp_bits_per_bit": [0.2078368067741394, 0.19356727600097656, 0.22376419603824615], "gpt_bits_per_byte": [8.240156173706055, 8.12727165222168, 8.349678993225098], "gpt_bit_acc": [0.5199117024739583, 0.5102991536458332, 0.5296850789388021], "gpt_train_s": 165, "spec": "anc:aa:1"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+anc:paper:1 {"copy_prev_acc": 0.8899141438802083, "mlp_acc": [0.9356917142868042, 0.934092104434967, 0.9372916221618652], "mlp_bits_per_bit": [0.22482363879680634, 0.22019442915916443, 0.2296595722436905], "gpt_bits_per_byte": [6.460685729980469, 6.373612880706787, 6.542661666870117], "gpt_bit_acc": [0.6933907063802083, 0.6864209493001302, 0.7005617268880209], "gpt_train_s": 167, "spec": "anc:paper:1"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+gan:1 {"copy_prev_acc": 0.9413216145833334, "mlp_acc": [0.9582535624504089, 0.9503591060638428, 0.9659180641174316], "mlp_bits_per_bit": [0.19685539603233337, 0.1630181074142456, 0.2310582548379898], "gpt_bits_per_byte": [0.265998899936676, 0.23106838762760162, 0.3026626706123352], "gpt_bit_acc": [0.9767020670572917, 0.9728429667154949, 0.9806151733398437], "gpt_train_s": 170, "spec": "gan:1"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+anc:hard0.25:1 {"copy_prev_acc": 0.8291341145833333, "mlp_acc": [0.9112064838409424, 0.9039006233215332, 0.9178035259246826], "mlp_bits_per_bit": [0.3460811972618103, 0.31938740611076355, 0.3747371733188629], "gpt_bits_per_byte": [8.220966339111328, 8.108878135681152, 8.32334041595459], "gpt_bit_acc": [0.540172119140625, 0.5314570109049479, 0.5489601542154948], "gpt_train_s": 148, "spec": "anc:hard0.25:1"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+anc:hard1:1 {"copy_prev_acc": 0.6632002766927083, "mlp_acc": [0.9200060367584229, 0.9166083931922913, 0.9231629371643066], "mlp_bits_per_bit": [0.31087183952331543, 0.2949163019657135, 0.32851994037628174], "gpt_bits_per_byte": [7.574185371398926, 7.432521820068359, 7.696733474731445], "gpt_bit_acc": [0.5905253092447917, 0.5784981994628907, 0.6023331909179688], "gpt_train_s": 151, "spec": "anc:hard1:1"}
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+anc:hard4:1 {"copy_prev_acc": 0.6530131022135417, "mlp_acc": [0.9208687543869019, 0.9182273149490356, 0.9232649803161621], "mlp_bits_per_bit": [0.29958438873291016, 0.2905549705028534, 0.30894047021865845], "gpt_bits_per_byte": [7.522012710571289, 7.421383857727051, 7.609951496124268], "gpt_bit_acc": [0.597606201171875, 0.5883413391113281, 0.6075252787272135], "gpt_train_s": 149, "spec": "anc:hard4:1"}
+NB_DONE
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+/home/claude/anc_prng/attacks.py:37: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.tr = nn.TransformerEncoder(layer, L); s.out = nn.Linear(d, 256)
+chacha:0 {"copy_prev_acc": 0.5003458658854166, "mlp_acc": [0.4997587203979492, 0.499168336391449, 0.5003659129142761], "mlp_bits_per_bit": [1.0004627704620361, 1.0004167556762695, 1.0005085468292236], "gpt_bits_per_byte": [8.045544624328613, 8.044046401977539, 8.046932220458984], "gpt_bit_acc": [0.4997037760416667, 0.49914184570312503, 0.5002982686360676], "gpt_train_s": 165, "spec": "chacha:0"}
+CHACHA_DONE
+chacha:0 {"copy_prev_acc": 0.5003458658854166, "mlp_acc": [0.4997587203979492, 0.499168336391449, 0.5003659129142761], "mlp_bits_per_bit": [1.0004627704620361, 1.0004167556762695, 1.0005085468292236], "gpt_bits_per_byte": [8.043200492858887, 8.041701316833496, 8.044607162475586], "gpt_bit_acc": [0.4994291178385417, 0.4988447875976562, 0.5000398864746094], "gpt_train_s": 161, "spec": "chacha:0"}
+CHACHA_DONE

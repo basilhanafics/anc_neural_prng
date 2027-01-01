@@ -1,0 +1,27 @@
+G 6 {'bias_max': 0.4983000159263611, 'sac_R_mean': 0.10301250219345093, 'sac_R_maxdev': 0.498199999332428, 'sac_K_mean': 0.05043749883770943, 'sac_K_maxdev': 0.49889999628067017} {'posthoc_bob_bit_acc': 0.7128976583480835, 'posthoc_eve_bit_acc': 0.7074312567710876} 766
+G 6 rounds_to_pass 12 r8:b32/f25 r16:b3/f3 r24:b3/f3 r32:b3/f3 r40:b3/f3 r48:b3/f2 r64:b3/f3 r80:b2/f3 r96:b2/f3
+P 7 {'bias_max': 0.4326000213623047, 'sac_R_mean': 0.12054687738418579, 'sac_R_maxdev': 0.4572499990463257, 'sac_K_mean': 0.09556405991315842, 'sac_K_maxdev': 0.46720001101493835} {'posthoc_bob_bit_acc': 0.49988046288490295, 'posthoc_eve_bit_acc': 0.5038398504257202} 222
+P 7 rounds_to_pass 18 r8:b94/f39 r16:b6/f2 r24:b3/f3 r32:b3/f2 r40:b2/f3 r48:b3/f3 r64:b3/f3 r80:b3/f3 r96:b2/f3
+PD 7 {'bias_max': 0.0504000186920166, 'sac_R_mean': 0.12132421880960464, 'sac_R_maxdev': 0.38580000400543213, 'sac_K_mean': 0.1077195331454277, 'sac_K_maxdev': 0.39695000648498535} {'posthoc_bob_bit_acc': 0.5808898210525513, 'posthoc_eve_bit_acc': 0.609108567237854} 360
+PD 7 rounds_to_pass 12 r8:b25/f4 r16:b3/f3 r24:b2/f3 r32:b3/f3 r40:b4/f3 r48:b3/f3 r64:b3/f3 r80:b3/f3 r96:b4/f3
+P 8 {'bias_max': 0.45649999380111694, 'sac_R_mean': 0.09870312362909317, 'sac_R_maxdev': 0.4704500138759613, 'sac_K_mean': 0.07991093397140503, 'sac_K_maxdev': 0.47690001130104065} {'posthoc_bob_bit_acc': 0.500573456287384, 'posthoc_eve_bit_acc': 0.5106179714202881} 288
+P 8 rounds_to_pass 33 r8:b214/f183 r16:b69/f19 r24:b23/f4 r32:b7/f3 r40:b2/f3 r48:b3/f3 r64:b2/f3 r80:b2/f3 r96:b3/f3
+PD 8 {'bias_max': 0.04009997844696045, 'sac_R_mean': 0.12215546518564224, 'sac_R_maxdev': 0.3845999836921692, 'sac_K_mean': 0.10846640914678574, 'sac_K_maxdev': 0.3953999876976013} {'posthoc_bob_bit_acc': 0.5773913860321045, 'posthoc_eve_bit_acc': 0.6094976663589478} 361
+PD 8 rounds_to_pass 13 r8:b30/f4 r16:b3/f3 r24:b4/f2 r32:b3/f2 r40:b3/f3 r48:b3/f2 r64:b3/f3 r80:b3/f3 r96:b2/f3
+G 9 {'bias_max': 0.4583500027656555, 'sac_R_mean': 0.10470937192440033, 'sac_R_maxdev': 0.4699999988079071, 'sac_K_mean': 0.051496874541044235, 'sac_K_maxdev': 0.48464998602867126} {'posthoc_bob_bit_acc': 0.7019156217575073, 'posthoc_eve_bit_acc': 0.6959554553031921} 900
+G 9 rounds_to_pass 14 r8:b88/f28 r16:b3/f3 r24:b3/f2 r32:b3/f3 r40:b2/f3 r48:b3/f3 r64:b3/f3 r80:b3/f3 r96:b3/f3
+P 10 {'bias_max': 0.4888499975204468, 'sac_R_mean': 0.10445859283208847, 'sac_R_maxdev': 0.49195000529289246, 'sac_K_mean': 0.08492109179496765, 'sac_K_maxdev': 0.49355000257492065} {'posthoc_bob_bit_acc': 0.5000273585319519, 'posthoc_eve_bit_acc': 0.4999960958957672} 222
+P 10 rounds_to_pass 90 r8:b229/f205 r16:b79/f25 r24:b6/f3 r32:b3/f2 r40:b3/f3 r48:b3/f3 r64:b3/f3 r80:b2/f3 r96:b3/f2
+PD 10 {'bias_max': 0.04385000467300415, 'sac_R_mean': 0.12187109142541885, 'sac_R_maxdev': 0.38279998302459717, 'sac_K_mean': 0.1068226546049118, 'sac_K_maxdev': 0.39730000495910645} {'posthoc_bob_bit_acc': 0.5781601667404175, 'posthoc_eve_bit_acc': 0.6082624793052673} 307
+PD 10 rounds_to_pass 13 r8:b38/f10 r16:b2/f2 r24:b3/f2 r32:b3/f3 r40:b2/f3 r48:b3/f3 r64:b3/f2 r80:b3/f3 r96:b3/f2
+AS 4 {'bias_max': 0.5, 'sac_R_mean': 0.025264844298362732, 'sac_R_maxdev': 0.5, 'sac_K_mean': 0.06212577968835831, 'sac_K_maxdev': 0.5} {'posthoc_bob_bit_acc': 0.7474343776702881, 'posthoc_eve_bit_acc': 0.6506390571594238} 189
+AS 4 rounds_to_pass 86 r8:b256/f256 r16:b256/f256 r24:b214/f237 r32:b179/f217 r40:b128/f69 r48:b101/f43 r64:b28/f8 r80:b5/f3 r96:b3/f3
+G_tanh512 4 {'bias_max': 0.37700000405311584, 'sac_R_mean': 0.05828593671321869, 'sac_R_maxdev': 0.46700000762939453, 'sac_K_mean': 0.03866562619805336, 'sac_K_maxdev': 0.47690001130104065} {'posthoc_bob_bit_acc': 0.5944609642028809, 'posthoc_eve_bit_acc': 0.6460601687431335} 993
+G_tanh512 4 rounds_to_pass 24 r8:b238/f233 r16:b29/f7 r24:b4/f3 r32:b2/f3 r40:b3/f3 r48:b2/f3 r64:b3/f3 r80:b3/f3 r96:b3/f3
+P_tanh512 4 {'bias_max': 0.5, 'sac_R_mean': 0.021460937336087227, 'sac_R_maxdev': 0.5, 'sac_K_mean': 0.009783593937754631, 'sac_K_maxdev': 0.5} {'posthoc_bob_bit_acc': 0.5005742311477661, 'posthoc_eve_bit_acc': 0.5609390735626221} 417
+P_tanh512 4 rounds_to_pass 65 r8:b256/f256 r16:b255/f253 r24:b146/f148 r32:b80/f30 r40:b31/f7 r48:b16/f4 r64:b7/f2 r80:b2/f3 r96:b2/f2
+G_tanh512 5 {'bias_max': 0.41304999589920044, 'sac_R_mean': 0.06054374948143959, 'sac_R_maxdev': 0.47189998626708984, 'sac_K_mean': 0.03796406090259552, 'sac_K_maxdev': 0.4803999960422516} {'posthoc_bob_bit_acc': 0.5860539078712463, 'posthoc_eve_bit_acc': 0.6511398553848267} 1011
+G_tanh512 5 rounds_to_pass 22 r8:b232/f214 r16:b25/f4 r24:b3/f3 r32:b3/f3 r40:b2/f3 r48:b3/f3 r64:b3/f3 r80:b3/f2 r96:b3/f3
+P_tanh512 5 {'bias_max': 0.5, 'sac_R_mean': 0.025996094569563866, 'sac_R_maxdev': 0.5, 'sac_K_mean': 0.010035156272351742, 'sac_K_maxdev': 0.5} {'posthoc_bob_bit_acc': 0.4988468885421753, 'posthoc_eve_bit_acc': 0.5685820579528809} 412
+P_tanh512 5 rounds_to_pass 57 r8:b256/f256 r16:b235/f220 r24:b156/f111 r32:b95/f56 r40:b15/f6 r48:b10/f3 r64:b2/f3 r80:b3/f3 r96:b3/f4
+DONE

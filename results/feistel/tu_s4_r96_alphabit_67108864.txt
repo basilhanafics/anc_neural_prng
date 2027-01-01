@@ -1,0 +1,360 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+          Starting Alphabit:   nb = 67108864
+          Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 67108864,  r =  0,   s = 32,   L =    2,
+       Sparse =  FALSE
+
+       Number of bits = n = 67108864
+       Number of cells = 2^L =                  4
+       Expected number per cell =    16777216
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  7.4505806e-09,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :    2
+Value of the statistic                :    1.09
+p-value of test                       :    0.58
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.08
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 67108864,  r =  0,   s = 32,   L =    4,
+       Sparse =  FALSE
+
+       Number of bits = n = 67108864
+       Number of cells = 2^L =                 16
+       Expected number per cell =     4194304
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  5.2154064e-08,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :    8
+Value of the statistic                :   10.33
+p-value of test                       :    0.24
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.06
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 67108864,  r =  0,   s = 32,   L =    8,
+       Sparse =  FALSE
+
+       Number of bits = n = 67108864
+       Number of cells = 2^L =                256
+       Expected number per cell =      262144
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  9.4622374e-07,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :  128
+Value of the statistic                :  146.64
+p-value of test                       :    0.12
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.07
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+smultin_MultinomialBitsOver test:
+-----------------------------------------------
+   N =  1,  n = 67108864,  r =  0,   s = 32,   L =   16,
+       Sparse =  FALSE
+
+       Number of bits = n = 67108864
+       Number of cells = 2^L =              65536
+       Expected number per cell =        1024
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  0.00024413317,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          : 32768
+Value of the statistic                :32889.64
+p-value of test                       :    0.32
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.17
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 2097152,  r =  0,   s = 32,   L = 16,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  201
+Chi-square statistic                  :  201.92
+p-value of test                       :    0.47
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.07
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 1048576,  r =  0,   s = 32,   L = 32,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          :  373
+Chi-square statistic                  :  359.94
+p-value of test                       :    0.68
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.06
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 2097152,  r =  0,   s = 32,   L = 32
+
+
+
+-----------------------------------------------
+Normal statistic                      : 5.87e-3
+p-value of test                       :    0.50
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.06
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1048576,  r =  0,   s = 32,   L0 =   64,   L1 =   64
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   34
+ChiSquare statistic                   :   31.51
+p-value of test                       :    0.59
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   33
+ChiSquare statistic                   :   39.92
+p-value of test                       :    0.19
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   32
+ChiSquare statistic                   :   24.64
+p-value of test                       :    0.82
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   19.10
+p-value of test                       :    0.83
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   17
+ChiSquare statistic                   :   15.11
+p-value of test                       :    0.59
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.28
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = vm, Linux
+
+fe_s4_r96
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 209715,  r =  0,   s = 32,   L0 =  320,   L1 =  320
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   68
+ChiSquare statistic                   :   66.39
+p-value of test                       :    0.53
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   69
+ChiSquare statistic                   :   66.81
+p-value of test                       :    0.55
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :  160
+ChiSquare statistic                   :  177.62
+p-value of test                       :    0.16
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   62
+ChiSquare statistic                   :   53.53
+p-value of test                       :    0.77
+
+
+-------------------------------words_used 18874366
+----------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   35
+ChiSquare statistic                   :   29.57
+p-value of test                       :    0.73
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.18
+
+Generator state:
+
+
+
+
+
+========= Summary results of Alphabit =========
+
+ Version:          TestU01 1.2.3
+ Generator:        fe_s4_r96
+ Number of bits:   67108864
+ Number of statistics:  17
+ Total CPU time:   00:00:01.04
+
+ All tests were passed
+
+
+

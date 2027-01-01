@@ -1,0 +1,25 @@
+done aa 2
+done aa 1
+done aa 4
+done aa 3
+done aa 6
+done aa 5
+done aa 8
+done aa 7
+done aa 10
+done aa 9
+done paper 1
+done paper 2
+done paper 3
+done paper 4
+done paper 5
+done gan 2
+done gan 1
+done gan 3
+done hard0.25 1
+done hard0.25 4
+done hard1 1
+done hard1 4
+done hard4 1
+done hard4 4
+Q2_DONE

@@ -1,0 +1,31 @@
+[
+ {
+  "label": "ChaCha20",
+  "battery": "small",
+  "n_stats": 15,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 16,
+  "all_passed": true
+ },
+ {
+  "label": "ChaCha20",
+  "battery": "rabbit",
+  "n_stats": 40,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 251,
+  "all_passed": true
+ },
+ {
+  "label": "ChaCha20",
+  "battery": "alphabit",
+  "n_stats": 17,
+  "n_fail": 1,
+  "fails": [
+   "8  RandomWalk1 C (L = 64)          0.9998"
+  ],
+  "seconds": 29,
+  "all_passed": false
+ }
+]

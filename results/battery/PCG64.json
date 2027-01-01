@@ -1,0 +1,29 @@
+[
+ {
+  "label": "PCG64",
+  "battery": "small",
+  "n_stats": 15,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 18,
+  "all_passed": true
+ },
+ {
+  "label": "PCG64",
+  "battery": "rabbit",
+  "n_stats": 40,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 371,
+  "all_passed": true
+ },
+ {
+  "label": "PCG64",
+  "battery": "alphabit",
+  "n_stats": 17,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 28,
+  "all_passed": true
+ }
+]

@@ -1,0 +1,90 @@
+{
+ "De Bernardi trained, 16-bit offsets": {
+  "order2": {
+   "holds": 0.9997638821038919,
+   "bit_acc": 0.9383164895782447
+  },
+  "bits_changed_between_calls": 0.47144749058811564,
+  "order3": {
+   "holds": 0.0350639302874827,
+   "bit_acc": 0.9171010019647365
+  }
+ },
+ "De Bernardi trained, offsets 2^20..2^24": {
+  "order2": {
+   "holds": 1.0,
+   "bit_acc": 0.9434525626933724
+  },
+  "bits_changed_between_calls": 0.4926117661273912,
+  "order3": {
+   "holds": 0.036383255965469506,
+   "bit_acc": 0.9220816854487338
+  }
+ },
+ "untrained 4x30 leaky, inputs/2^16, output x2^20": {
+  "order2": {
+   "holds": 1.0,
+   "bit_acc": 0.9614175215762906
+  },
+  "bits_changed_between_calls": 0.01893028846153846,
+  "order3": {
+   "holds": 0.2611759915302549,
+   "bit_acc": 0.9458334605831095
+  }
+ },
+ "untrained 4x30 leaky, inputs/2^16, output x2^26": {
+  "order2": {
+   "holds": 0.9994984530206807,
+   "bit_acc": 0.9381141609672691
+  },
+  "bits_changed_between_calls": 0.19321592643467647,
+  "order3": {
+   "holds": 0.039514618454271525,
+   "bit_acc": 0.916988799474713
+  }
+ },
+ "untrained 4x30 tanh, inputs/2^16, output x2^20": {
+  "order2": {
+   "holds": 1.0,
+   "bit_acc": 0.9376663384424362
+  },
+  "bits_changed_between_calls": 0.04875738960113961,
+  "order3": {
+   "holds": 0.030199527648831336,
+   "bit_acc": 0.9175496910375438
+  }
+ },
+ "untrained 4x30 tanh, inputs/2^16, output x2^26": {
+  "order2": {
+   "holds": 1.0,
+   "bit_acc": 0.9374683479889269
+  },
+  "bits_changed_between_calls": 0.23502078245828248,
+  "order3": {
+   "holds": 0.043435133154165646,
+   "bit_acc": 0.9180708552202947
+  }
+ },
+ "untrained 4x30 sigmoid, inputs/2^16, output x2^20": {
+  "order2": {
+   "holds": 1.0,
+   "bit_acc": 0.9995000559762254
+  },
+  "bits_changed_between_calls": 0.0002494276556776557,
+  "order3": {
+   "holds": 0.984171349458425,
+   "bit_acc": 0.9992508296685397
+  }
+ },
+ "untrained 4x30 sigmoid, inputs/2^16, output x2^26": {
+  "order2": {
+   "holds": 1.0,
+   "bit_acc": 0.968050513454649
+  },
+  "bits_changed_between_calls": 0.01597769129019129,
+  "order3": {
+   "holds": 0.2866536362896001,
+   "bit_acc": 0.9537384202703804
+  }
+ }
+}

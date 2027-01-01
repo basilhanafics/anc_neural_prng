@@ -1,0 +1,7 @@
+AS 1 {'bias_max': 0.5, 'sac_R_mean': 0.024921875447034836, 'sac_R_maxdev': 0.5, 'sac_K_mean': 0.06073671951889992, 'sac_K_maxdev': 0.5} {'posthoc_bob_bit_acc': 0.7269015908241272, 'posthoc_eve_bit_acc': 0.6453765630722046} 187
+AS 1 rounds_to_pass 82 r8:b256/f256 r16:b245/f235 r24:b179/f188 r32:b133/f70 r40:b81/f40 r48:b57/f19 r64:b12/f3 r80:b5/f3 r96:b3/f4
+AS 2 {'bias_max': 0.4998999834060669, 'sac_R_mean': 0.02425546944141388, 'sac_R_maxdev': 0.5, 'sac_K_mean': 0.05993359535932541, 'sac_K_maxdev': 0.5} {'posthoc_bob_bit_acc': 0.735421895980835, 'posthoc_eve_bit_acc': 0.6497523188591003} 193
+AS 2 rounds_to_pass 67 r8:b256/f256 r16:b256/f255 r24:b203/f165 r32:b202/f164 r40:b99/f42 r48:b95/f39 r64:b11/f3 r80:b4/f3 r96:b2/f2
+AS 3 {'bias_max': 0.49239999055862427, 'sac_R_mean': 0.025340624153614044, 'sac_R_maxdev': 0.4981499910354614, 'sac_K_mean': 0.05880625173449516, 'sac_K_maxdev': 0.4964999854564667} {'posthoc_bob_bit_acc': 0.7116976380348206, 'posthoc_eve_bit_acc': 0.6435109376907349} 192
+AS 3 rounds_to_pass 87 r8:b256/f256 r16:b253/f254 r24:b215/f227 r32:b208/f172 r40:b128/f81 r48:b114/f51 r64:b22/f3 r80:b8/f3 r96:b2/f3
+DONE

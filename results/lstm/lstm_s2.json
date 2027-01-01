@@ -1,0 +1,99 @@
+{
+ "seed": 2,
+ "train_log_last": {
+  "step": 10000,
+  "pred_mae": 13747.25,
+  "t": 98
+ },
+ "recurrence_16bit": {
+  "order1": {
+   "within_rounding": 0.48628001628001627,
+   "within_64": 0.48638990638990637,
+   "bit_acc": 0.7438058671652422
+  },
+  "order2": {
+   "within_rounding": 0.9997028171307605,
+   "within_64": 0.9997679531021006,
+   "bit_acc": 0.9398600021881615
+  },
+  "order3": {
+   "within_rounding": 0.9995846567310042,
+   "within_64": 0.9996457366235035,
+   "bit_acc": 0.9185402605566415
+  },
+  "order4": {
+   "within_rounding": 0.9994745845552298,
+   "within_64": 0.9995193874226131,
+   "bit_acc": 0.8965809811827957
+  },
+  "order5": {
+   "within_rounding": 0.9993563106005053,
+   "within_64": 0.9993970504359162,
+   "bit_acc": 0.8753604520593987
+  },
+  "bits_changed_between_calls": 0.25619413283475784
+ },
+ "recurrence_beyond": {
+  "order1": {
+   "within_rounding": 0.0,
+   "within_64": 0.0,
+   "bit_acc": 0.492049088064713
+  },
+  "order2": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 0.9453575672223578
+  },
+  "order3": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 0.9267493981085593
+  },
+  "order4": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 0.9000310565330728
+  },
+  "order5": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 0.8865200159903852
+  },
+  "bits_changed_between_calls": 0.5079509119352871
+ },
+ "stats": {
+  "ones": 0.4974639415740967,
+  "monobit_p": 7.227383097180716e-96,
+  "byte_chi2_p": 0.0
+ },
+ "brute_force": {
+  "success": 1.0,
+  "mean_candidates": 1.0,
+  "seconds_per_target": 0.08021422624588012,
+  "n_targets": 100
+ },
+ "next_block": {
+  "copy_prev_acc": 0.5012654622395833,
+  "mlp_acc": [
+   0.9095967411994934,
+   0.9081557393074036,
+   0.9111499190330505
+  ],
+  "mlp_bits_per_bit": [
+   0.2747637927532196,
+   0.27150988578796387,
+   0.2781390845775604
+  ],
+  "gpt_bits_per_byte": [
+   7.999817371368408,
+   7.997567176818848,
+   8.001985549926758
+  ],
+  "gpt_bit_acc": [
+   0.5071529134114583,
+   0.5061303507486978,
+   0.5081962076822917
+  ],
+  "gpt_train_s": 125
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "untrained_s1": {
+  "distinct_words": 2,
+  "frac_saturated_outputs": 1.0,
+  "ones_frac": 0.5000095367431641,
+  "frac_words_constant_across_offsets": 0.9999980926222629,
+  "order2_recurrence_holds_abs_le_2": 0.9999961851863155,
+  "order2_exact": 0.9999961851863155
+ },
+ "trained50_s1": {
+  "distinct_words": 2,
+  "frac_saturated_outputs": 1.0,
+  "ones_frac": 0.5000095367431641,
+  "frac_words_constant_across_offsets": 0.9999980926222629,
+  "order2_recurrence_holds_abs_le_2": 0.9999961851863155,
+  "order2_exact": 0.9999961851863155,
+  "train_s": 11,
+  "last_losses": [
+   0,
+   1.0,
+   0.0
+  ]
+ },
+ "trained300_s1": {
+  "distinct_words": 2,
+  "frac_saturated_outputs": 1.0,
+  "ones_frac": 0.5000095367431641,
+  "frac_words_constant_across_offsets": 0.9999980926222629,
+  "order2_recurrence_holds_abs_le_2": 0.9999961851863155,
+  "order2_exact": 0.9999961851863155,
+  "train_s": 54,
+  "last_losses": [
+   250,
+   1.0,
+   0.0
+  ]
+ },
+ "untrained_s2": {
+  "distinct_words": 2,
+  "frac_saturated_outputs": 1.0,
+  "ones_frac": 0.6249809265136719,
+  "frac_words_constant_across_offsets": 0.9999904631113146,
+  "order2_recurrence_holds_abs_le_2": 0.9999828333384198,
+  "order2_exact": 0.9999828333384198
+ },
+ "trained50_s2": {
+  "distinct_words": 2,
+  "frac_saturated_outputs": 1.0,
+  "ones_frac": 0.6249809265136719,
+  "frac_words_constant_across_offsets": 0.9999904631113146,
+  "order2_recurrence_holds_abs_le_2": 0.9999828333384198,
+  "order2_exact": 0.9999828333384198,
+  "train_s": 9,
+  "last_losses": [
+   0,
+   1.0,
+   0.0
+  ]
+ },
+ "trained300_s2": {
+  "distinct_words": 2,
+  "frac_saturated_outputs": 1.0,
+  "ones_frac": 0.6249809265136719,
+  "frac_words_constant_across_offsets": 0.9999904631113146,
+  "order2_recurrence_holds_abs_le_2": 0.9999828333384198,
+  "order2_exact": 0.9999828333384198,
+  "train_s": 54,
+  "last_losses": [
+   250,
+   1.0,
+   0.0
+  ]
+ }
+}

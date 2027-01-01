@@ -1,0 +1,498 @@
+{
+ "nextblock": {
+  "hard1": {
+   "seeds": [
+    1,
+    4,
+    6,
+    8,
+    10
+   ],
+   "mlp": [
+    0.9148920059204102,
+    0.0047124277651791925
+   ],
+   "mlp_min": 0.9064273834228516,
+   "copy": [
+    0.6549458821614583,
+    0.0076729902305877765
+   ]
+  },
+  "paper": {
+   "seeds": [
+    1,
+    4
+   ],
+   "mlp": [
+    0.937604159116745,
+    0.001912444829940796
+   ],
+   "mlp_min": 0.9356917142868042,
+   "copy": [
+    0.8866402180989583,
+    0.00327392578125002
+   ]
+  },
+  "aa": {
+   "seeds": [
+    1,
+    4,
+    6,
+    8,
+    10
+   ],
+   "mlp": [
+    0.9442215919494629,
+    0.007223774037881539
+   ],
+   "mlp_min": 0.9329789280891418,
+   "copy": [
+    0.96212158203125,
+    0.005381377065824509
+   ]
+  },
+  "hard4": {
+   "seeds": [
+    1,
+    4,
+    6,
+    8,
+    10
+   ],
+   "mlp": [
+    0.922223699092865,
+    0.002980643618181431
+   ],
+   "mlp_min": 0.917926013469696,
+   "copy": [
+    0.6518225097656251,
+    0.0050561189034862165
+   ]
+  },
+  "hard0.25": {
+   "seeds": [
+    1,
+    4
+   ],
+   "mlp": [
+    0.9070961475372314,
+    0.0041103363037109375
+   ],
+   "mlp_min": 0.9029858112335205,
+   "copy": [
+    0.8242057291666667,
+    0.004928385416666681
+   ]
+  }
+ },
+ "key_recovery": {
+  "hard1": {
+   "seeds": [
+    1,
+    4,
+    6,
+    8,
+    10
+   ],
+   "n_targets": 200,
+   "future": [
+    0.9927937498688698,
+    0.02468448456243783
+   ],
+   "key_bits": [
+    0.992890625,
+    0.03053068624735407
+   ],
+   "frac_targets_future_ge_99": 0.915,
+   "frac_full_key": 0.915,
+   "best_keyfree_baseline": 0.7525935146212578,
+   "advantage_over_baseline": [
+    0.240200235247612,
+    0.04673358866137233
+   ],
+   "key_sensitivity": 0.3440710145235062,
+   "wilcoxon_p_adv_gt_0": 7.1805297953695e-35
+  },
+  "aa": {
+   "seeds": [
+    1,
+    4,
+    6,
+    8,
+    10
+   ],
+   "n_targets": 200,
+   "future": [
+    0.8698640623688698,
+    0.03919347495430356
+   ],
+   "key_bits": [
+    0.871171875,
+    0.04784153274989603
+   ],
+   "frac_targets_future_ge_99": 0.02,
+   "frac_full_key": 0.02,
+   "best_keyfree_baseline": 0.8815456268191337,
+   "advantage_over_baseline": [
+    -0.011681564450263977,
+    0.03844619348356366
+   ],
+   "key_sensitivity": 0.4506018343567848,
+   "wilcoxon_p_adv_gt_0": 0.9999985525056337
+  },
+  "hard4": {
+   "seeds": [
+    1,
+    4,
+    6,
+    8,
+    10
+   ],
+   "n_targets": 200,
+   "future": [
+    0.9859267568588257,
+    0.028565178612635723
+   ],
+   "key_bits": [
+    0.98859375,
+    0.02824237659860622
+   ],
+   "frac_targets_future_ge_99": 0.795,
+   "frac_full_key": 0.795,
+   "best_keyfree_baseline": 0.7362920695543289,
+   "advantage_over_baseline": [
+    0.24963468730449676,
+    0.046553305237460416
+   ],
+   "key_sensitivity": 0.3153783977031708,
+   "wilcoxon_p_adv_gt_0": 7.180630928894819e-35
+  },
+  "paper": {
+   "seeds": [
+    1,
+    4
+   ],
+   "n_targets": 80,
+   "future": [
+    0.9648228488862515,
+    0.006835629208255117
+   ],
+   "key_bits": [
+    0.618359375,
+    0.07394171156380121
+   ],
+   "frac_targets_future_ge_99": 0.0,
+   "frac_full_key": 0.0,
+   "best_keyfree_baseline": 0.952439646422863,
+   "advantage_over_baseline": [
+    0.012383202463388443,
+    0.007705308279713341
+   ],
+   "key_sensitivity": 0.04756035357713699,
+   "wilcoxon_p_adv_gt_0": 1.689185048539323e-14
+  },
+  "hard0.25": {
+   "seeds": [
+    1,
+    4
+   ],
+   "n_targets": 80,
+   "future": [
+    0.9193695321679115,
+    0.042184003034538634
+   ],
+   "key_bits": [
+    0.937890625,
+    0.04349640509121846
+   ],
+   "frac_targets_future_ge_99": 0.1625,
+   "frac_full_key": 0.1625,
+   "best_keyfree_baseline": 0.8522430688142777,
+   "advantage_over_baseline": [
+    0.06712646335363388,
+    0.04808224012557873
+   ],
+   "key_sensitivity": 0.4354604471474886,
+   "wilcoxon_p_adv_gt_0": 1.4036171194848471e-14
+  },
+  "gan": {
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "n_targets": 120,
+   "future": [
+    0.8288248054683208,
+    0.24158248762077641
+   ],
+   "key_bits": [
+    0.558984375,
+    0.05595490083749926
+   ],
+   "frac_targets_future_ge_99": 0.19166666666666668,
+   "frac_full_key": 0.0,
+   "best_keyfree_baseline": 0.8542628906667232,
+   "advantage_over_baseline": [
+    -0.025438085198402405,
+    0.2100121076727731
+   ],
+   "key_sensitivity": 0.3318755200753609,
+   "wilcoxon_p_adv_gt_0": 0.408903003874836
+  }
+ },
+ "sensitivity_vs_advantage_spearman": [
+  -0.38998786140955133,
+  5.155090491425102e-29
+ ],
+ "extraction": {
+  "hard1_s1": {
+   "sign": {
+    "ones": 0.5306981801986694,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.8663891553878784,
+    "copy_prev_acc": 0.6700398763020833
+   },
+   "debiased_sign": {
+    "ones": 0.531441330909729,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.86663818359375,
+    "copy_prev_acc": 0.67309326171875
+   },
+   "quantile_2bit": {
+    "ones": 0.5296717882156372,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 128,
+    "mlp_next_call_acc": 0.8567232489585876,
+    "copy_prev_acc": 0.543272705078125
+   },
+   "cdf_8bit": {
+    "ones": 0.511571392416954,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 512,
+    "mlp_next_call_acc": 0.6219645142555237,
+    "copy_prev_acc": 0.5162159220377605
+   }
+  },
+  "hard4_s1": {
+   "sign": {
+    "ones": 0.552780270576477,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.8636564016342163,
+    "copy_prev_acc": 0.6487630208333334
+   },
+   "debiased_sign": {
+    "ones": 0.5563840866088867,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.8673356175422668,
+    "copy_prev_acc": 0.6533414713541666
+   },
+   "quantile_2bit": {
+    "ones": 0.5413926243782043,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 128,
+    "mlp_next_call_acc": 0.8570902347564697,
+    "copy_prev_acc": 0.5319124348958333
+   },
+   "cdf_8bit": {
+    "ones": 0.5136810094118118,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 512,
+    "mlp_next_call_acc": 0.6263813376426697,
+    "copy_prev_acc": 0.5105199178059896
+   }
+  },
+  "paper_s1": {
+   "sign": {
+    "ones": 0.5211995840072632,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.9100309014320374,
+    "copy_prev_acc": 0.8914567057291667
+   },
+   "debiased_sign": {
+    "ones": 0.48226475715637207,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.9111116528511047,
+    "copy_prev_acc": 0.89277099609375
+   },
+   "quantile_2bit": {
+    "ones": 0.48873579502105713,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 128,
+    "mlp_next_call_acc": 0.8525341749191284,
+    "copy_prev_acc": 0.8123164876302084
+   },
+   "cdf_8bit": {
+    "ones": 0.5023189187049866,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 512,
+    "mlp_next_call_acc": 0.6237166523933411,
+    "copy_prev_acc": 0.5945187377929687
+   }
+  },
+  "aa_s1": {
+   "sign": {
+    "ones": 0.5279486179351807,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.9044775366783142,
+    "copy_prev_acc": 0.9707161458333333
+   },
+   "debiased_sign": {
+    "ones": 0.5411903858184814,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 64,
+    "mlp_next_call_acc": 0.9032332301139832,
+    "copy_prev_acc": 0.9697867838541666
+   },
+   "quantile_2bit": {
+    "ones": 0.5697264671325684,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 128,
+    "mlp_next_call_acc": 0.8467228412628174,
+    "copy_prev_acc": 0.9414668782552084
+   },
+   "cdf_8bit": {
+    "ones": 0.5209469646215439,
+    "monobit_p": 0.0,
+    "byte_chi2_p": 0.0,
+    "bits_per_call": 512,
+    "mlp_next_call_acc": 0.6640465259552002,
+    "copy_prev_acc": 0.6942893473307291
+   }
+  }
+ },
+ "prop2": {
+  "De Bernardi trained, 16-bit offsets": {
+   "order2": {
+    "holds": 0.9997638821038919,
+    "bit_acc": 0.9383164895782447
+   },
+   "bits_changed_between_calls": 0.47144749058811564,
+   "order3": {
+    "holds": 0.0350639302874827,
+    "bit_acc": 0.9171010019647365
+   }
+  },
+  "De Bernardi trained, offsets 2^20..2^24": {
+   "order2": {
+    "holds": 1.0,
+    "bit_acc": 0.9434525626933724
+   },
+   "bits_changed_between_calls": 0.4926117661273912,
+   "order3": {
+    "holds": 0.036383255965469506,
+    "bit_acc": 0.9220816854487338
+   }
+  },
+  "untrained 4x30 leaky, inputs/2^16, output x2^20": {
+   "order2": {
+    "holds": 1.0,
+    "bit_acc": 0.9614175215762906
+   },
+   "bits_changed_between_calls": 0.01893028846153846,
+   "order3": {
+    "holds": 0.2611759915302549,
+    "bit_acc": 0.9458334605831095
+   }
+  },
+  "untrained 4x30 leaky, inputs/2^16, output x2^26": {
+   "order2": {
+    "holds": 0.9994984530206807,
+    "bit_acc": 0.9381141609672691
+   },
+   "bits_changed_between_calls": 0.19321592643467647,
+   "order3": {
+    "holds": 0.039514618454271525,
+    "bit_acc": 0.916988799474713
+   }
+  },
+  "untrained 4x30 tanh, inputs/2^16, output x2^20": {
+   "order2": {
+    "holds": 1.0,
+    "bit_acc": 0.9376663384424362
+   },
+   "bits_changed_between_calls": 0.04875738960113961,
+   "order3": {
+    "holds": 0.030199527648831336,
+    "bit_acc": 0.9175496910375438
+   }
+  },
+  "untrained 4x30 tanh, inputs/2^16, output x2^26": {
+   "order2": {
+    "holds": 1.0,
+    "bit_acc": 0.9374683479889269
+   },
+   "bits_changed_between_calls": 0.23502078245828248,
+   "order3": {
+    "holds": 0.043435133154165646,
+    "bit_acc": 0.9180708552202947
+   }
+  },
+  "untrained 4x30 sigmoid, inputs/2^16, output x2^20": {
+   "order2": {
+    "holds": 1.0,
+    "bit_acc": 0.9995000559762254
+   },
+   "bits_changed_between_calls": 0.0002494276556776557,
+   "order3": {
+    "holds": 0.984171349458425,
+    "bit_acc": 0.9992508296685397
+   }
+  },
+  "untrained 4x30 sigmoid, inputs/2^16, output x2^26": {
+   "order2": {
+    "holds": 1.0,
+    "bit_acc": 0.968050513454649
+   },
+   "bits_changed_between_calls": 0.01597769129019129,
+   "order3": {
+    "holds": 0.2866536362896001,
+    "bit_acc": 0.9537384202703804
+   }
+  }
+ },
+ "lr_sweep": {
+  "L_1e-4_s1": {
+   "steps": 20000,
+   "bob_err": 0.4351869523525238,
+   "best_bob_err": 0.4351869523525238
+  },
+  "L_3e-4_s1": {
+   "steps": 20000,
+   "bob_err": 0.46435546875,
+   "best_bob_err": 0.44875720143318176
+  },
+  "L_3e-4_s2": {
+   "steps": 20000,
+   "bob_err": 0.468505859375,
+   "best_bob_err": 0.44995465874671936
+  },
+  "W_3e-4_s1": {
+   "steps": 20000,
+   "bob_err": 0.49980252981185913,
+   "best_bob_err": 0.4991772174835205
+  }
+ }
+}

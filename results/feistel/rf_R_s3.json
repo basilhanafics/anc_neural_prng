@@ -1,0 +1,15 @@
+{
+ "var": "R",
+ "seed": 3,
+ "train_log": {},
+ "single_round": {
+  "bias_max": 0.49900001287460327,
+  "sac_R_mean": 0.0494687482714653,
+  "sac_R_maxdev": 0.4994499981403351,
+  "sac_K_mean": 0.049397654831409454,
+  "sac_K_maxdev": 0.49924999475479126
+ },
+ "posthoc_bob_bit_acc": 0.7349093556404114,
+ "posthoc_eve_bit_acc": 0.7105429768562317,
+ "train_s": 46
+}

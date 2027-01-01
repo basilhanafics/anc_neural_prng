@@ -1,0 +1,29 @@
+[
+ {
+  "label": "hard1_s1",
+  "battery": "alphabit",
+  "n_stats": 17,
+  "n_fail": 17,
+  "fails": [
+   "1  MultinomialBitsOver, L = 2     1.1e-32",
+   "2  MultinomialBitsOver, L = 4     1.1e-32",
+   "3  MultinomialBitsOver, L = 8     1.1e-32",
+   "4  MultinomialBitsOver, L = 16    1.1e-32",
+   "5  HammingIndep, L = 16             eps",
+   "6  HammingIndep, L = 32             eps",
+   "7  HammingCorr, L = 32            1 - eps1",
+   "8  RandomWalk1 H (L = 64)           eps",
+   "8  RandomWalk1 M (L = 64)           eps",
+   "8  RandomWalk1 J (L = 64)           eps",
+   "8  RandomWalk1 R (L = 64)           eps",
+   "8  RandomWalk1 C (L = 64)           eps",
+   "9  RandomWalk1 H (L = 320)          eps",
+   "9  RandomWalk1 M (L = 320)          eps",
+   "9  RandomWalk1 J (L = 320)          eps",
+   "9  RandomWalk1 R (L = 320)          eps",
+   "9  RandomWalk1 C (L = 320)          eps"
+  ],
+  "seconds": 437,
+  "all_passed": false
+ }
+]

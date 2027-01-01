@@ -1,0 +1,99 @@
+{
+ "seed": 3,
+ "train_log_last": {
+  "step": 10000,
+  "pred_mae": 1.2367515012101649e-07,
+  "t": 102
+ },
+ "recurrence_16bit": {
+  "order1": {
+   "within_rounding": 0.0,
+   "within_64": 0.0,
+   "bit_acc": 0.8921937957875458
+  },
+  "order2": {
+   "within_rounding": 0.0,
+   "within_64": 0.0,
+   "bit_acc": 0.90018977848681
+  },
+  "order3": {
+   "within_rounding": 0.0,
+   "within_64": 0.0,
+   "bit_acc": 0.8945216108294649
+  },
+  "order4": {
+   "within_rounding": 0.0,
+   "within_64": 0.0,
+   "bit_acc": 0.8928984273175301
+  },
+  "order5": {
+   "within_rounding": 0.0,
+   "within_64": 0.0,
+   "bit_acc": 0.8924199716858143
+  },
+  "bits_changed_between_calls": 0.10780620421245421
+ },
+ "recurrence_beyond": {
+  "order1": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 1.0
+  },
+  "order2": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 1.0
+  },
+  "order3": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 1.0
+  },
+  "order4": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 1.0
+  },
+  "order5": {
+   "within_rounding": 1.0,
+   "within_64": 1.0,
+   "bit_acc": 1.0
+  },
+  "bits_changed_between_calls": 0.0
+ },
+ "stats": {
+  "ones": 0.096119225025177,
+  "monobit_p": 0.0,
+  "byte_chi2_p": 0.0
+ },
+ "brute_force": {
+  "success": 0.0,
+  "mean_candidates": 0.03,
+  "seconds_per_target": 0.09437723636627197,
+  "n_targets": 100
+ },
+ "next_block": {
+  "copy_prev_acc": 1.0,
+  "mlp_acc": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "mlp_bits_per_bit": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gpt_bits_per_byte": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gpt_bit_acc": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gpt_train_s": 125
+ }
+}

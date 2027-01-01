@@ -1,0 +1,20 @@
+{
+ "tag": "aa",
+ "seed": 9,
+ "train_log_last": {
+  "step": 12000,
+  "bob_err": 0.20868945121765137,
+  "eve_err": 0.34657901525497437,
+  "t": 843
+ },
+ "bob_acc": 0.8103758096694946,
+ "eve_cotrained_acc": 0.6447640657424927,
+ "converged": false,
+ "diffusion": {
+  "key_flip": 0.06765781342983246,
+  "ctr_bit_flip": 0.03397578001022339,
+  "next_counter": 0.04918593913316727,
+  "max_abs_bit_bias": 0.18724998831748962,
+  "mean_abs_bit_bias": 0.12447968125343323
+ }
+}

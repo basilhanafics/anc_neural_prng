@@ -1,0 +1,29 @@
+[
+ {
+  "label": "AES-128-CTR",
+  "battery": "small",
+  "n_stats": 15,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 17,
+  "all_passed": true
+ },
+ {
+  "label": "AES-128-CTR",
+  "battery": "rabbit",
+  "n_stats": 40,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 337,
+  "all_passed": true
+ },
+ {
+  "label": "AES-128-CTR",
+  "battery": "alphabit",
+  "n_stats": 17,
+  "n_fail": 0,
+  "fails": [],
+  "seconds": 52,
+  "all_passed": true
+ }
+]

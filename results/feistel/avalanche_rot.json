@@ -1,0 +1,562 @@
+{
+ "trained_s1_r4": {
+  "ctr_flip": 0.05160742253065109,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.16342774033546448,
+  "key_flip_min": 0.046875,
+  "next_ctr": 0.06977343559265137,
+  "max_bit_bias": 0.0899999737739563
+ },
+ "trained_s1_r8": {
+  "ctr_flip": 0.15041601657867432,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.3048339784145355,
+  "key_flip_min": 0.140625,
+  "next_ctr": 0.17402148246765137,
+  "max_bit_bias": 0.02325001358985901
+ },
+ "trained_s1_r12": {
+  "ctr_flip": 0.2607695460319519,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.3981992304325104,
+  "key_flip_min": 0.2421875,
+  "next_ctr": 0.2820195257663727,
+  "max_bit_bias": 0.021250009536743164
+ },
+ "trained_s1_r16": {
+  "ctr_flip": 0.3527851700782776,
+  "ctr_flip_min": 0.078125,
+  "key_flip": 0.45057421922683716,
+  "key_flip_min": 0.3046875,
+  "next_ctr": 0.3689921796321869,
+  "max_bit_bias": 0.023500025272369385
+ },
+ "trained_s1_r20": {
+  "ctr_flip": 0.41493555903434753,
+  "ctr_flip_min": 0.203125,
+  "key_flip": 0.47667577862739563,
+  "key_flip_min": 0.3203125,
+  "next_ctr": 0.4253476560115814,
+  "max_bit_bias": 0.018999993801116943
+ },
+ "trained_s1_r24": {
+  "ctr_flip": 0.45408007502555847,
+  "ctr_flip_min": 0.2265625,
+  "key_flip": 0.4884414076805115,
+  "key_flip_min": 0.328125,
+  "next_ctr": 0.4595586061477661,
+  "max_bit_bias": 0.02175000309944153
+ },
+ "trained_s1_r32": {
+  "ctr_flip": 0.4874511659145355,
+  "ctr_flip_min": 0.328125,
+  "key_flip": 0.4973398447036743,
+  "key_flip_min": 0.3515625,
+  "next_ctr": 0.4887382686138153,
+  "max_bit_bias": 0.021250009536743164
+ },
+ "trained_s4_r4": {
+  "ctr_flip": 0.06440625339746475,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.1766347587108612,
+  "key_flip_min": 0.0546875,
+  "next_ctr": 0.0841679722070694,
+  "max_bit_bias": 0.09150001406669617
+ },
+ "trained_s4_r8": {
+  "ctr_flip": 0.19127929210662842,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.33246681094169617,
+  "key_flip_min": 0.15625,
+  "next_ctr": 0.21602147817611694,
+  "max_bit_bias": 0.020749986171722412
+ },
+ "trained_s4_r12": {
+  "ctr_flip": 0.31883788108825684,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.42433398962020874,
+  "key_flip_min": 0.25,
+  "next_ctr": 0.33814647793769836,
+  "max_bit_bias": 0.02724999189376831
+ },
+ "trained_s4_r16": {
+  "ctr_flip": 0.40727928280830383,
+  "ctr_flip_min": 0.0390625,
+  "key_flip": 0.46739649772644043,
+  "key_flip_min": 0.3203125,
+  "next_ctr": 0.4188515543937683,
+  "max_bit_bias": 0.027500003576278687
+ },
+ "trained_s4_r20": {
+  "ctr_flip": 0.4563066363334656,
+  "ctr_flip_min": 0.1328125,
+  "key_flip": 0.48576173186302185,
+  "key_flip_min": 0.34375,
+  "next_ctr": 0.46153125166893005,
+  "max_bit_bias": 0.03299999237060547
+ },
+ "trained_s4_r24": {
+  "ctr_flip": 0.48009374737739563,
+  "ctr_flip_min": 0.3046875,
+  "key_flip": 0.4950800836086273,
+  "key_flip_min": 0.3203125,
+  "next_ctr": 0.4820878803730011,
+  "max_bit_bias": 0.027000010013580322
+ },
+ "trained_s4_r32": {
+  "ctr_flip": 0.49590039253234863,
+  "ctr_flip_min": 0.34375,
+  "key_flip": 0.49756836891174316,
+  "key_flip_min": 0.328125,
+  "next_ctr": 0.4969414174556732,
+  "max_bit_bias": 0.021499991416931152
+ },
+ "trained_s6_r4": {
+  "ctr_flip": 0.06300000101327896,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.17333203554153442,
+  "key_flip_min": 0.0546875,
+  "next_ctr": 0.0806269496679306,
+  "max_bit_bias": 0.109499990940094
+ },
+ "trained_s6_r8": {
+  "ctr_flip": 0.18580469489097595,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.32753515243530273,
+  "key_flip_min": 0.1640625,
+  "next_ctr": 0.20769727230072021,
+  "max_bit_bias": 0.02824997901916504
+ },
+ "trained_s6_r12": {
+  "ctr_flip": 0.3116523325443268,
+  "ctr_flip_min": 0.0390625,
+  "key_flip": 0.419001966714859,
+  "key_flip_min": 0.2421875,
+  "next_ctr": 0.3288554549217224,
+  "max_bit_bias": 0.020749986171722412
+ },
+ "trained_s6_r16": {
+  "ctr_flip": 0.3999902307987213,
+  "ctr_flip_min": 0.1171875,
+  "key_flip": 0.46500781178474426,
+  "key_flip_min": 0.2890625,
+  "next_ctr": 0.41108399629592896,
+  "max_bit_bias": 0.02250000834465027
+ },
+ "trained_s6_r20": {
+  "ctr_flip": 0.4504765570163727,
+  "ctr_flip_min": 0.21875,
+  "key_flip": 0.48586326837539673,
+  "key_flip_min": 0.3203125,
+  "next_ctr": 0.45705273747444153,
+  "max_bit_bias": 0.02499997615814209
+ },
+ "trained_s6_r24": {
+  "ctr_flip": 0.47676366567611694,
+  "ctr_flip_min": 0.3125,
+  "key_flip": 0.49460938572883606,
+  "key_flip_min": 0.34375,
+  "next_ctr": 0.481138676404953,
+  "max_bit_bias": 0.022000014781951904
+ },
+ "trained_s6_r32": {
+  "ctr_flip": 0.49590232968330383,
+  "ctr_flip_min": 0.3359375,
+  "key_flip": 0.49897655844688416,
+  "key_flip_min": 0.359375,
+  "next_ctr": 0.49562695622444153,
+  "max_bit_bias": 0.02399998903274536
+ },
+ "trained_s8_r4": {
+  "ctr_flip": 0.05512695387005806,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.16869141161441803,
+  "key_flip_min": 0.0390625,
+  "next_ctr": 0.07456054538488388,
+  "max_bit_bias": 0.08700001239776611
+ },
+ "trained_s8_r8": {
+  "ctr_flip": 0.1611933559179306,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.31663477420806885,
+  "key_flip_min": 0.1484375,
+  "next_ctr": 0.18562890589237213,
+  "max_bit_bias": 0.020749986171722412
+ },
+ "trained_s8_r12": {
+  "ctr_flip": 0.27628907561302185,
+  "ctr_flip_min": 0.0234375,
+  "key_flip": 0.4074648320674896,
+  "key_flip_min": 0.2265625,
+  "next_ctr": 0.2979179620742798,
+  "max_bit_bias": 0.021250009536743164
+ },
+ "trained_s8_r16": {
+  "ctr_flip": 0.36777734756469727,
+  "ctr_flip_min": 0.078125,
+  "key_flip": 0.4560488164424896,
+  "key_flip_min": 0.28125,
+  "next_ctr": 0.38300392031669617,
+  "max_bit_bias": 0.020749986171722412
+ },
+ "trained_s8_r20": {
+  "ctr_flip": 0.4287695288658142,
+  "ctr_flip_min": 0.1875,
+  "key_flip": 0.4794043004512787,
+  "key_flip_min": 0.328125,
+  "next_ctr": 0.43681055307388306,
+  "max_bit_bias": 0.026750028133392334
+ },
+ "trained_s8_r24": {
+  "ctr_flip": 0.4625195264816284,
+  "ctr_flip_min": 0.265625,
+  "key_flip": 0.4912187457084656,
+  "key_flip_min": 0.359375,
+  "next_ctr": 0.466552734375,
+  "max_bit_bias": 0.020749986171722412
+ },
+ "trained_s8_r32": {
+  "ctr_flip": 0.4912363290786743,
+  "ctr_flip_min": 0.3125,
+  "key_flip": 0.4979609251022339,
+  "key_flip_min": 0.359375,
+  "next_ctr": 0.49050194025039673,
+  "max_bit_bias": 0.0247499942779541
+ },
+ "trained_s10_r4": {
+  "ctr_flip": 0.06452929973602295,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.17490234971046448,
+  "key_flip_min": 0.0546875,
+  "next_ctr": 0.08294140547513962,
+  "max_bit_bias": 0.0975000262260437
+ },
+ "trained_s10_r8": {
+  "ctr_flip": 0.19089452922344208,
+  "ctr_flip_min": 0.015625,
+  "key_flip": 0.3294921815395355,
+  "key_flip_min": 0.1640625,
+  "next_ctr": 0.21305078268051147,
+  "max_bit_bias": 0.02249997854232788
+ },
+ "trained_s10_r12": {
+  "ctr_flip": 0.31904688477516174,
+  "ctr_flip_min": 0.0546875,
+  "key_flip": 0.42140233516693115,
+  "key_flip_min": 0.2578125,
+  "next_ctr": 0.3353945314884186,
+  "max_bit_bias": 0.024500012397766113
+ },
+ "trained_s10_r16": {
+  "ctr_flip": 0.40568944811820984,
+  "ctr_flip_min": 0.140625,
+  "key_flip": 0.46751171350479126,
+  "key_flip_min": 0.3125,
+  "next_ctr": 0.4155605435371399,
+  "max_bit_bias": 0.023000001907348633
+ },
+ "trained_s10_r20": {
+  "ctr_flip": 0.4549570381641388,
+  "ctr_flip_min": 0.2578125,
+  "key_flip": 0.48808592557907104,
+  "key_flip_min": 0.34375,
+  "next_ctr": 0.45936718583106995,
+  "max_bit_bias": 0.02174997329711914
+ },
+ "trained_s10_r24": {
+  "ctr_flip": 0.4792206883430481,
+  "ctr_flip_min": 0.296875,
+  "key_flip": 0.49498438835144043,
+  "key_flip_min": 0.328125,
+  "next_ctr": 0.4815683662891388,
+  "max_bit_bias": 0.018750011920928955
+ },
+ "trained_s10_r32": {
+  "ctr_flip": 0.4964355528354645,
+  "ctr_flip_min": 0.34375,
+  "key_flip": 0.49998047947883606,
+  "key_flip_min": 0.3671875,
+  "next_ctr": 0.49616795778274536,
+  "max_bit_bias": 0.02250000834465027
+ },
+ "untrainedL_s1_r4": {
+  "ctr_flip": 0.08162499964237213,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.1208515614271164,
+  "key_flip_min": 0.015625,
+  "next_ctr": 0.10160156339406967,
+  "max_bit_bias": 0.49000000953674316
+ },
+ "untrainedL_s1_r8": {
+  "ctr_flip": 0.2234472632408142,
+  "ctr_flip_min": 0.015625,
+  "key_flip": 0.27058008313179016,
+  "key_flip_min": 0.0859375,
+  "next_ctr": 0.24336718022823334,
+  "max_bit_bias": 0.3634999990463257
+ },
+ "untrainedL_s1_r12": {
+  "ctr_flip": 0.3471093773841858,
+  "ctr_flip_min": 0.0859375,
+  "key_flip": 0.3786914050579071,
+  "key_flip_min": 0.1875,
+  "next_ctr": 0.3594335913658142,
+  "max_bit_bias": 0.2355000078678131
+ },
+ "untrainedL_s1_r16": {
+  "ctr_flip": 0.4231562614440918,
+  "ctr_flip_min": 0.2265625,
+  "key_flip": 0.43931639194488525,
+  "key_flip_min": 0.2734375,
+  "next_ctr": 0.4293203055858612,
+  "max_bit_bias": 0.18199998140335083
+ },
+ "untrainedL_s1_r20": {
+  "ctr_flip": 0.4620664119720459,
+  "ctr_flip_min": 0.2890625,
+  "key_flip": 0.4699433445930481,
+  "key_flip_min": 0.28125,
+  "next_ctr": 0.4655058681964874,
+  "max_bit_bias": 0.13975000381469727
+ },
+ "untrainedL_s1_r24": {
+  "ctr_flip": 0.48194530606269836,
+  "ctr_flip_min": 0.328125,
+  "key_flip": 0.4843496084213257,
+  "key_flip_min": 0.3203125,
+  "next_ctr": 0.4823066294193268,
+  "max_bit_bias": 0.09149998426437378
+ },
+ "untrainedL_s1_r32": {
+  "ctr_flip": 0.4966679811477661,
+  "ctr_flip_min": 0.34375,
+  "key_flip": 0.4959199130535126,
+  "key_flip_min": 0.34375,
+  "next_ctr": 0.4961777329444885,
+  "max_bit_bias": 0.06174999475479126
+ },
+ "untrainedL_s2_r4": {
+  "ctr_flip": 0.07313671708106995,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.10841992497444153,
+  "key_flip_min": 0.0078125,
+  "next_ctr": 0.0899980440735817,
+  "max_bit_bias": 0.499750018119812
+ },
+ "untrainedL_s2_r8": {
+  "ctr_flip": 0.21250391006469727,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.25733983516693115,
+  "key_flip_min": 0.09375,
+  "next_ctr": 0.23170313239097595,
+  "max_bit_bias": 0.46700000762939453
+ },
+ "untrainedL_s2_r12": {
+  "ctr_flip": 0.338748037815094,
+  "ctr_flip_min": 0.03125,
+  "key_flip": 0.3719414174556732,
+  "key_flip_min": 0.1953125,
+  "next_ctr": 0.34852930903434753,
+  "max_bit_bias": 0.2824999988079071
+ },
+ "untrainedL_s2_r16": {
+  "ctr_flip": 0.41862499713897705,
+  "ctr_flip_min": 0.15625,
+  "key_flip": 0.43761134147644043,
+  "key_flip_min": 0.265625,
+  "next_ctr": 0.4255390763282776,
+  "max_bit_bias": 0.187250018119812
+ },
+ "untrainedL_s2_r20": {
+  "ctr_flip": 0.4605195224285126,
+  "ctr_flip_min": 0.296875,
+  "key_flip": 0.47157227993011475,
+  "key_flip_min": 0.28125,
+  "next_ctr": 0.46391990780830383,
+  "max_bit_bias": 0.11774998903274536
+ },
+ "untrainedL_s2_r24": {
+  "ctr_flip": 0.48246875405311584,
+  "ctr_flip_min": 0.3203125,
+  "key_flip": 0.48762109875679016,
+  "key_flip_min": 0.3125,
+  "next_ctr": 0.4833085834980011,
+  "max_bit_bias": 0.10399997234344482
+ },
+ "untrainedL_s2_r32": {
+  "ctr_flip": 0.4962792992591858,
+  "ctr_flip_min": 0.34375,
+  "key_flip": 0.4963925778865814,
+  "key_flip_min": 0.3359375,
+  "next_ctr": 0.49677929282188416,
+  "max_bit_bias": 0.03049999475479126
+ },
+ "untrainedL_s3_r4": {
+  "ctr_flip": 0.08066601306200027,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.1243300810456276,
+  "key_flip_min": 0.0078125,
+  "next_ctr": 0.10210937261581421,
+  "max_bit_bias": 0.4909999966621399
+ },
+ "untrainedL_s3_r8": {
+  "ctr_flip": 0.2309218794107437,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.28141406178474426,
+  "key_flip_min": 0.09375,
+  "next_ctr": 0.25202733278274536,
+  "max_bit_bias": 0.4482499957084656
+ },
+ "untrainedL_s3_r12": {
+  "ctr_flip": 0.3573359251022339,
+  "ctr_flip_min": 0.09375,
+  "key_flip": 0.39219725131988525,
+  "key_flip_min": 0.203125,
+  "next_ctr": 0.3703593611717224,
+  "max_bit_bias": 0.2639999985694885
+ },
+ "untrainedL_s3_r16": {
+  "ctr_flip": 0.4331972599029541,
+  "ctr_flip_min": 0.1953125,
+  "key_flip": 0.4501347541809082,
+  "key_flip_min": 0.28125,
+  "next_ctr": 0.4411562383174896,
+  "max_bit_bias": 0.164249986410141
+ },
+ "untrainedL_s3_r20": {
+  "ctr_flip": 0.4714003801345825,
+  "ctr_flip_min": 0.296875,
+  "key_flip": 0.4787929654121399,
+  "key_flip_min": 0.3203125,
+  "next_ctr": 0.47404491901397705,
+  "max_bit_bias": 0.10449999570846558
+ },
+ "untrainedL_s3_r24": {
+  "ctr_flip": 0.4868808686733246,
+  "ctr_flip_min": 0.296875,
+  "key_flip": 0.4908183515071869,
+  "key_flip_min": 0.3359375,
+  "next_ctr": 0.4891406297683716,
+  "max_bit_bias": 0.056500017642974854
+ },
+ "untrainedL_s3_r32": {
+  "ctr_flip": 0.4980117082595825,
+  "ctr_flip_min": 0.359375,
+  "key_flip": 0.49802538752555847,
+  "key_flip_min": 0.34375,
+  "next_ctr": 0.49827733635902405,
+  "max_bit_bias": 0.02324998378753662
+ },
+ "untrained_s1_r4": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "untrained_s1_r8": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "untrained_s1_r12": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "untrained_s1_r16": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "untrained_s1_r20": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "untrained_s1_r24": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "untrained_s1_r32": {
+  "ctr_flip": 0.0078125,
+  "ctr_flip_min": 0.0078125,
+  "key_flip": 0.0,
+  "key_flip_min": 0.0,
+  "next_ctr": 0.015740234404802322,
+  "max_bit_bias": 0.5
+ },
+ "linear_s1_r4": {
+  "ctr_flip": 0.0234375,
+  "ctr_flip_min": 0.0234375,
+  "key_flip": 0.0703125,
+  "key_flip_min": 0.0703125,
+  "next_ctr": 0.04620898514986038,
+  "max_bit_bias": 0.018999993801116943
+ },
+ "linear_s1_r8": {
+  "ctr_flip": 0.03125,
+  "ctr_flip_min": 0.03125,
+  "key_flip": 0.2109375,
+  "key_flip_min": 0.2109375,
+  "next_ctr": 0.061921875923871994,
+  "max_bit_bias": 0.023000001907348633
+ },
+ "linear_s1_r12": {
+  "ctr_flip": 0.0546875,
+  "ctr_flip_min": 0.0546875,
+  "key_flip": 0.359375,
+  "key_flip_min": 0.359375,
+  "next_ctr": 0.1071464866399765,
+  "max_bit_bias": 0.02174997329711914
+ },
+ "linear_s1_r16": {
+  "ctr_flip": 0.0390625,
+  "ctr_flip_min": 0.0390625,
+  "key_flip": 0.4765625,
+  "key_flip_min": 0.4765625,
+  "next_ctr": 0.07766211032867432,
+  "max_bit_bias": 0.02000001072883606
+ },
+ "linear_s1_r20": {
+  "ctr_flip": 0.078125,
+  "ctr_flip_min": 0.078125,
+  "key_flip": 0.4765625,
+  "key_flip_min": 0.4765625,
+  "next_ctr": 0.1533554643392563,
+  "max_bit_bias": 0.022249996662139893
+ },
+ "linear_s1_r24": {
+  "ctr_flip": 0.0703125,
+  "ctr_flip_min": 0.0703125,
+  "key_flip": 0.46875,
+  "key_flip_min": 0.46875,
+  "next_ctr": 0.1385527402162552,
+  "max_bit_bias": 0.025250017642974854
+ },
+ "linear_s1_r32": {
+  "ctr_flip": 0.046875,
+  "ctr_flip_min": 0.046875,
+  "key_flip": 0.5078125,
+  "key_flip_min": 0.5078125,
+  "next_ctr": 0.09096484631299973,
+  "max_bit_bias": 0.020749986171722412
+ }
+}
